@@ -1,0 +1,293 @@
+html {
+  font-size: 10px;
+}
+body {
+  font-family: 'Open Sans', serif;
+  font-size: 2rem;
+  padding-top: 80px;
+}
+/* Main header */
+.flex {
+  display: flex;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  height: 80px;
+  z-index: 100;
+  background-color: #fff;
+}
+.flex * {
+  display: inline;
+}
+
+.flex h1 {
+  font-family: Pacifico, cursive;
+  font-weight: normal;
+  margin-left: 20px;
+}
+
+.flex img {
+  height: 20px;
+  margin-left: 10px;
+}
+
+.nav-link {
+  margin: 20px;
+}
+
+header li a {
+  text-decoration: none;
+  color: #6B2737;
+  font-size: 2.2rem;
+  font-weight: bold;
+}
+/* fix the hover effect, make it modern-looking */
+a:hover {
+  font-weight: bold;
+  font-size: 2.6rem;
+  color: #000;
+}
+
+main {
+  max-width: 1200px;
+  margin: 0px auto;
+}
+
+:is(h1, h2, h3, h4, h5, h6) {
+  font-family: Merriweather, serif;
+  font-weight: 600;
+}
+/* 1st section */
+.hero {
+  text-align: center;
+  font-size: 3rem;
+  margin-top: 80px;
+}
+
+input[type="email"] {
+  display: block;
+  margin: 10px;
+  padding: 5px;
+  width: 40%;
+  height: 5vh;
+  border: 1px solid #BBC8CA;
+  font-family: 'Open Sans', serif;
+  font-size: 1.6rem;
+  border-radius: 5px;
+}
+
+::placeholder {
+  text-align: center;
+  font-size: 1.7rem;
+  color: #424342;
+  font-weight: 500;
+}
+
+input[type="submit"] {
+  display: block;
+  margin: 10px;
+  padding: 5px;
+  width: 20%;
+  height: 5vh;
+  border: 1px solid #5B0B1F;
+  background-color: #6E0D25;
+  color: #FFFFFF;
+  font-family: 'Open Sans', serif;
+  font-size: 1.6rem;
+  border-radius: 5px;
+}
+/* div to center the input buttons */
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+/* section for 'why people choose Nido */
+.text-heavy {
+  max-width: 800px;
+  margin: 70px auto;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+  border-radius: 5px;
+  padding: 50px;
+}
+
+.text-heavy h3 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 50px;
+  width: 100%;
+  align-items: center;
+}
+
+
+.grid-item h4 {
+  font-size: 2rem;
+  font-weight: normal;
+  margin-bottom: 25px;
+  text-align: center;
+  font-style: italic;
+}
+
+svg {
+  display: block;
+  margin: 30px auto;
+}
+
+.grid-item p {
+  line-height: 1.5;
+  font-weight: lighter;
+  color: #252323;
+  font-size: 1.7rem;
+  line-height: 1.8;
+  text-align: justify;
+}
+/* section */
+#testimonials {
+  margin-top: 100px;
+}
+
+#testimonials h3 {
+  font-size: 2.3rem;
+  text-align: center;
+  font-weight: bold;
+  margin-bottom: 70px;
+}
+
+.testimonials-container {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1000px;
+  margin: 50px auto;
+}
+
+.testimonial {
+  flex: 1;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-right: 40px;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.avatar {
+  text-align: center;
+  color: #A23E48;
+  font-family: Allura, cursive;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.city {
+  text-align: center;
+  color: #3F403F;
+  font-size: 1.5rem;
+  margin-top: -15px;
+}
+
+.quote {
+  font-weight: bold;
+  font-size: 2rem;
+  text-align: center;
+}
+
+.whole-quote {
+  font-size: 1.5rem;
+  font-weight: lighter;
+  text-align: center;
+  margin-top: 15px;
+  line-height: 2.5;
+}
+/* section #video */
+
+#video-section {
+  max-width: 1000px;
+  margin: 100px auto;
+}
+
+#video-section header {
+  text-align: center;
+  font-size: 2.2rem;
+  font-weight: normal;
+  margin-bottom: 60px;
+}
+
+.video-container {
+  display: grid;
+  grid-template-columns: minmax(420px,1fr) minmax(360px, 1fr);
+  column-gap: 30px;
+  align-items: start;
+  padding: 30px 30px 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+}
+
+.video-container > video {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  aspect-ratio: 16 / 9;
+}
+
+.list-wrap {
+  display: grid;
+  grid-template-columns: 40px 1fr;
+  align-items: start;
+  column-gap: 12px;
+}
+
+
+.number {
+  display: grid;
+  place-items: center;
+  background-color: #6E0D25;
+  color: #fff;
+  padding:  10px 15px;
+  border-radius: 50%;
+}  
+
+.list h4 {
+  margin-top: 10px;
+  font-size: 1.8rem;
+}
+
+.list p {
+  font-size: 1.4rem;
+  font-weight: lighter;
+  text-align: center;
+  line-height: 1.5;
+}
+
+footer {
+  margin-top: auto;
+  background-color: #F7F4F3;
+  color: #484747;
+  text-align: center;
+  padding: 20px 0;
+  width: 100%;
+  
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.footer-links a {
+  color: #484747;
+  text-decoration: none;
+  margin: 0 10px;
+  font-size: 1.2rem;
+}
+
+.footer-links a:hover {
+  font-weight: bold;
+  font-size: 1.5rem;
+}
